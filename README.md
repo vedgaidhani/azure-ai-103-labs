@@ -11,7 +11,7 @@ This repository focuses on building cloud-connected Generative AI applications w
 | Module | Topic | Status | Path |
 | :--- | :--- | :--- | :--- |
 | 01 | Plan and Prepare to Develop a Solution on Azure | Completed | [`01-plan-and-prepare`](./01-generative-ai-apps/01-plan-and-prepare) |
-| 02 | Next Module (Upcoming) | Planned | — |
+| 02 | Select, deploy, and evaluate Microsoft Foundry models | Completed | [`Select, deploy, and evaluate Microsoft Foundry models`]|
 
 ---
 
